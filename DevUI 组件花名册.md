@@ -1,0 +1,70 @@
+截止到20201.3.2，DevUI官网一共展示了57个组件，这些组件分成6类，以下是组件花名册。
+
+- 通用
+1. [Button 按钮](https://devui.design/components/zh-cn/button)
+2. [DragDrop 拖拽](https://devui.design/components/zh-cn/dragdrop)
+3. [Fullscreen 全屏](https://devui.design/components/zh-cn/fullscreen)
+4. [Panel 面板](https://devui.design/components/zh-cn/panel)
+5. [Search 搜索](https://devui.design/components/zh-cn/search)
+6. [Status 状态](https://devui.design/components/zh-cn/status)
+7. [Sticky 便贴](https://devui.design/components/zh-cn/sticky)
+
+- 导航
+8. [Accordion 手风琴](https://devui.design/components/zh-cn/accordion)
+9. [Anchor 锚点](https://devui.design/components/zh-cn/anchor)
+10. [BackTop 回到顶部](https://devui.design/components/zh-cn/back-top)
+11. [Breadcrumb 面包屑](https://devui.design/components/zh-cn/breadcrumb)
+12. [Dropdown 下拉框](https://devui.design/components/zh-cn/dropdown)
+13. [Pagination 分页](https://devui.design/components/zh-cn/pagination)
+14. [StepsGuide 操作指引](https://devui.design/components/zh-cn/steps-guide)
+15. [Tabs 选项卡](https://devui.design/components/zh-cn/tabs)
+
+- 反馈
+16. [Alert 警告](https://devui.design/components/zh-cn/alert)
+17. [Drawer 抽屉板](https://devui.design/components/zh-cn/drawer)
+18. [Loading 加载提示](https://devui.design/components/zh-cn/loading)
+19. [Modal 模态框](https://devui.design/components/zh-cn/modal)
+20. [Popover 悬浮提示](https://devui.design/components/zh-cn/popover)
+21. [ReadTip 阅读提示](https://devui.design/components/zh-cn/read-tip)
+22. [Toast 全局通知](https://devui.design/components/zh-cn/toast)
+23. [Tooltip 提示](https://devui.design/components/zh-cn/tooltip)
+
+- 数据录入
+24. [AutoComplete 自动补全](https://devui.design/components/zh-cn/auto-complete)
+24. [Cascader 级联菜单](https://devui.design/components/zh-cn/cascader)
+25. [CheckBox 复选框](https://devui.design/components/zh-cn/checkbox)
+26. [DatePicker 日期选择器](https://devui.design/components/zh-cn/datepicker)
+27. [EditableSelect 可编辑下拉框](https://devui.design/components/zh-cn/editable-select)
+28. [Form 表单](https://devui.design/components/zh-cn/form)
+29. [InputNumber 数字输入框](https://devui.design/components/zh-cn/input-number)
+30. [MultiAutoComplete 多项自动补全](https://devui.design/components/zh-cn/multi-auto-complete)
+31. [Radio 单选框](https://devui.design/components/zh-cn/radio)
+32. [Select 下拉框](https://devui.design/components/zh-cn/select)
+33. [Slider 滑动条](https://devui.design/components/zh-cn/slider)
+34. [TagsInput 标签输入](https://devui.design/components/zh-cn/tags-input)
+35. [Textarea 多行文本库](https://devui.design/components/zh-cn/textarea)
+36. [TextInput 文本框](https://devui.design/components/zh-cn/text-input)
+37. [TimePicker 时间选择器](https://devui.design/components/zh-cn/time-picker)
+38. [Toggle 开关](https://devui.design/components/zh-cn/toggle)
+39. [Transfer 穿梭框](https://devui.design/components/zh-cn/transfer)
+40. [TreeSelect 树形下拉框](https://devui.design/components/zh-cn/tree-select)
+41. [Upload 上传](https://devui.design/components/zh-cn/upload)
+
+- 数据展示
+43. [Avatar 头像](https://devui.design/components/zh-cn/avatar)
+43. [Badge 徽标](https://devui.design/components/zh-cn/badge)
+44. [Card 卡片](https://devui.design/components/zh-cn/card)
+45. [Carousel 走马灯](https://devui.design/components/zh-cn/carousel)
+46. [DataTable 表格](https://devui.design/components/zh-cn/datatable)
+47. [Gantt 甘特图](https://devui.design/components/zh-cn/gantt)
+48. [ImagePreview 图片预览](https://devui.design/components/zh-cn/ImagePreview)
+49. [Progress 进度条](https://devui.design/components/zh-cn/progress)
+50. [QuadrantDiagram 象限图](https://devui.design/components/zh-cn/quadrant-diagram)
+51. [Rate 等级评估](https://devui.design/components/zh-cn/rate)
+52. [Tags 标签](https://devui.design/components/zh-cn/tags)
+53. [TimeAxis 时间轴](https://devui.design/components/zh-cn/time-axis)
+54. [Tree 树](https://devui.design/components/zh-cn/tree)
+
+- 布局
+56. [Layout 布局](https://devui.design/components/zh-cn/layout)
+56. [Splitter 分割器](https://devui.design/components/zh-cn/splitter)
