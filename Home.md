@@ -1,9 +1,9 @@
-- [1 快速开始](https://github.com/kagol/vue-devui/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
-- [2 Angular to Vue 迁移指南](https://github.com/kagol/vue-devui/wiki/Angular-to-Vue-%E7%A7%BB%E6%A4%8D%E6%8C%87%E5%8D%97)
-- [3 TSX 简明语法](https://github.com/kagol/vue-devui/wiki/TSX-%E7%AE%80%E6%98%8E%E8%AF%AD%E6%B3%95)
-- [4 项目进展和规划](https://github.com/kagol/vue-devui/wiki/%E9%A1%B9%E7%9B%AE%E8%BF%9B%E5%B1%95%E5%92%8C%E8%A7%84%E5%88%92)
-- [5 DevUI 组件花名册](https://github.com/kagol/vue-devui/wiki/DevUI-%E7%BB%84%E4%BB%B6%E8%8A%B1%E5%90%8D%E5%86%8C)
-- [6 代码量统计](https://github.com/kagol/vue-devui/wiki/%E7%BB%84%E4%BB%B6%E4%BB%A3%E7%A0%81%E9%87%8F%E7%BB%9F%E8%AE%A1)
+- [1 快速开始](https://gitee.com/devui/vue-devui/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
+- [2 Angular to Vue 迁移指南](https://gitee.com/devui/vue-devui/wiki/Angular-to-Vue-%E7%A7%BB%E6%A4%8D%E6%8C%87%E5%8D%97)
+- [3 TSX 简明语法](https://gitee.com/devui/vue-devui/wiki/TSX-%E7%AE%80%E6%98%8E%E8%AF%AD%E6%B3%95)
+- [4 项目进展和规划](https://gitee.com/devui/vue-devui/wiki/%E9%A1%B9%E7%9B%AE%E8%BF%9B%E5%B1%95%E5%92%8C%E8%A7%84%E5%88%92)
+- [5 DevUI 组件花名册](https://gitee.com/devui/vue-devui/wiki/DevUI-%E7%BB%84%E4%BB%B6%E8%8A%B1%E5%90%8D%E5%86%8C)
+- [6 代码量统计](https://gitee.com/devui/vue-devui/wiki/%E7%BB%84%E4%BB%B6%E4%BB%A3%E7%A0%81%E9%87%8F%E7%BB%9F%E8%AE%A1)
 
 ## 组件责任田认领情况
 
@@ -12,8 +12,11 @@
 | Accordion 手风琴  | [kagol](https://github.com/kagol) | 50% |
 | Alert 警告     | [to0simple](https://github.com/to0simple) | 100% |
 | Button 按钮     | [Zcating](https://github.com/Zcating) | 50% |
+| CheckBox | [brenner8023](https://gitee.com/brenner8023)| 100% |
 | Panel 面板     | [to0simple](https://github.com/to0simple) | 100% |
+| Radio | [brenner8023](https://gitee.com/brenner8023)| 100% |
 | Tabs 选项卡       | [flxy1028](https://github.com/flxy1028) | 100% |
+| Toggle | [brenner8023](https://gitee.com/brenner8023) | 100% |
 
 ## 官网移植进展情况
 
@@ -42,7 +45,7 @@
 
 1. carousel
 1. cascader
-1. checkbox
+1. checkbox - [brenner8023](https://gitee.com/brenner8023)
 1. data-table
 1. datepicker
 1. dragdrop
@@ -65,7 +68,7 @@
 1. popover
 1. progress
 1. quadrant-diagram
-1. radio
+1. radio - [brenner8023](https://gitee.com/brenner8023)
 1. rate
 1. read-tip
 1. search
@@ -85,7 +88,7 @@
 1. time-picker
 
 1. toast
-1. toggle
+1. toggle - [brenner8023](https://gitee.com/brenner8023)
 1. tooltip
 1. transfer
 1. tree
