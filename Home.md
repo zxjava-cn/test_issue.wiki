@@ -12,11 +12,11 @@
 | Accordion 手风琴  | [kagol](https://github.com/kagol) | 50% |
 | Alert 警告     | [to0simple](https://github.com/to0simple) | 100% |
 | Button 按钮     | [Zcating](https://github.com/Zcating) | 50% |
-| CheckBox | [brenner8023](https://gitee.com/brenner8023)| 100% |
+| CheckBox 复选框 | [brenner8023](https://gitee.com/brenner8023)| 100% |
 | Panel 面板     | [to0simple](https://github.com/to0simple) | 100% |
-| Radio | [brenner8023](https://gitee.com/brenner8023)| 100% |
+| Radio 单选框 | [brenner8023](https://gitee.com/brenner8023)| 100% |
 | Tabs 选项卡       | [flxy1028](https://github.com/flxy1028) | 100% |
-| Toggle | [brenner8023](https://gitee.com/brenner8023) | 100% |
+| Toggle 开关 | [brenner8023](https://gitee.com/brenner8023) | 100% |
 
 ## 官网移植进展情况
 
