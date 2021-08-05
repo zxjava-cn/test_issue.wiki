@@ -5,7 +5,7 @@
 - [5 DevUI 组件花名册](https://gitee.com/devui/vue-devui/wikis/DevUI%20%E7%BB%84%E4%BB%B6%E8%8A%B1%E5%90%8D%E5%86%8C)
 - [6 代码量统计](https://gitee.com/devui/vue-devui/wikis/%E7%BB%84%E4%BB%B6%E4%BB%A3%E7%A0%81%E9%87%8F%E7%BB%9F%E8%AE%A1)
 
-## ⭐⭐⭐组件责任田（请根据自己的时间和兴趣认领）
+## ⭐⭐⭐【必看】组件责任田（请根据自己的时间和兴趣认领）
 
 1. accordion - [kagol](https://github.com/kagol)
 1. alert - [to0simple](https://github.com/to0simple)
