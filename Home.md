@@ -5,32 +5,7 @@
 - [5 DevUI 组件花名册](https://gitee.com/devui/vue-devui/wikis/DevUI%20%E7%BB%84%E4%BB%B6%E8%8A%B1%E5%90%8D%E5%86%8C)
 - [6 代码量统计](https://gitee.com/devui/vue-devui/wikis/%E7%BB%84%E4%BB%B6%E4%BB%A3%E7%A0%81%E9%87%8F%E7%BB%9F%E8%AE%A1)
 
-## 组件责任田认领情况
-
-|组件                 |田主|进度|
-|--                    |--|--|
-| Accordion 手风琴  | [kagol](https://github.com/kagol) | 50% |
-| Alert 警告     | [to0simple](https://github.com/to0simple) | 100% |
-| Button 按钮     | [Zcating](https://github.com/Zcating) | 50% |
-| CheckBox 复选框 | [brenner8023](https://gitee.com/brenner8023)| 100% |
-| Panel 面板     | [to0simple](https://github.com/to0simple) | 100% |
-| Radio 单选框 | [brenner8023](https://gitee.com/brenner8023)| 100% |
-| Tabs 选项卡       | [flxy1028](https://github.com/flxy1028) | 100% |
-| Toggle 开关 | [brenner8023](https://gitee.com/brenner8023) | 100% |
-
-## 官网移植进展情况
-
-|组件                 |田主|进度|
-|--                    |--|--|
-| Api 文档    | [kagol](https://github.com/kagol) | 100% |
-| CodeBox 代码框    | [to0simple](https://github.com/to0simple) | 100% |
-| Highlight 代码高亮  | [to0simple](https://github.com/to0simple) | 0% |
-
-## 组件代码量
-
-![devui-all](https://user-images.githubusercontent.com/9566362/110135560-9f754400-7e09-11eb-9b9a-a1d9e9ba7749.png)
-
-## 组件责任田（请根据自己的时间和兴趣认领）
+## ⭐⭐⭐组件责任田（请根据自己的时间和兴趣认领）
 
 1. accordion - [kagol](https://github.com/kagol)
 1. alert - [to0simple](https://github.com/to0simple)
@@ -94,3 +69,30 @@
 1. tree
 1. tree-select
 1. upload
+
+## 组件责任田认领情况
+
+|组件                 |田主|进度|
+|--                    |--|--|
+| Accordion 手风琴  | [kagol](https://github.com/kagol) | 50% |
+| Alert 警告     | [to0simple](https://github.com/to0simple) | 100% |
+| Button 按钮     | [Zcating](https://github.com/Zcating) | 50% |
+| CheckBox 复选框 | [brenner8023](https://gitee.com/brenner8023)| 100% |
+| Panel 面板     | [to0simple](https://github.com/to0simple) | 100% |
+| Radio 单选框 | [brenner8023](https://gitee.com/brenner8023)| 100% |
+| Tabs 选项卡       | [flxy1028](https://github.com/flxy1028) | 100% |
+| Toggle 开关 | [brenner8023](https://gitee.com/brenner8023) | 100% |
+
+## 官网移植进展情况
+
+|组件                 |田主|进度|
+|--                    |--|--|
+| Api 文档    | [kagol](https://github.com/kagol) | 100% |
+| CodeBox 代码框    | [to0simple](https://github.com/to0simple) | 100% |
+| Highlight 代码高亮  | [to0simple](https://github.com/to0simple) | 0% |
+
+## 组件代码量
+
+![devui-all](https://user-images.githubusercontent.com/9566362/110135560-9f754400-7e09-11eb-9b9a-a1d9e9ba7749.png)
+
+
