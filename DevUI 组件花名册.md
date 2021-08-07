@@ -1,4 +1,7 @@
-截止到20201.3.2，DevUI官网一共展示了57个组件，这些组件分成6类，以下是组件花名册。
+2021.8.7更新，DevUI官网组件一共`61`个。
+
+------
+截止到2021.3.2，DevUI官网一共展示了57个组件，这些组件分成6类，以下是组件花名册。
 
 - 通用
 1. [Button 按钮](https://devui.design/components/zh-cn/button)
@@ -31,40 +34,47 @@
 
 - 数据录入
 24. [AutoComplete 自动补全](https://devui.design/components/zh-cn/auto-complete)
-24. [Cascader 级联菜单](https://devui.design/components/zh-cn/cascader)
-25. [CheckBox 复选框](https://devui.design/components/zh-cn/checkbox)
-26. [DatePicker 日期选择器](https://devui.design/components/zh-cn/datepicker)
-27. [EditableSelect 可编辑下拉框](https://devui.design/components/zh-cn/editable-select)
-28. [Form 表单](https://devui.design/components/zh-cn/form)
-29. [InputNumber 数字输入框](https://devui.design/components/zh-cn/input-number)
-30. [MultiAutoComplete 多项自动补全](https://devui.design/components/zh-cn/multi-auto-complete)
-31. [Radio 单选框](https://devui.design/components/zh-cn/radio)
-32. [Select 下拉框](https://devui.design/components/zh-cn/select)
-33. [Slider 滑动条](https://devui.design/components/zh-cn/slider)
-34. [TagsInput 标签输入](https://devui.design/components/zh-cn/tags-input)
-35. [Textarea 多行文本库](https://devui.design/components/zh-cn/textarea)
-36. [TextInput 文本框](https://devui.design/components/zh-cn/text-input)
-37. [TimePicker 时间选择器](https://devui.design/components/zh-cn/time-picker)
-38. [Toggle 开关](https://devui.design/components/zh-cn/toggle)
-39. [Transfer 穿梭框](https://devui.design/components/zh-cn/transfer)
-40. [TreeSelect 树形下拉框](https://devui.design/components/zh-cn/tree-select)
-41. [Upload 上传](https://devui.design/components/zh-cn/upload)
+25. [Cascader 级联菜单](https://devui.design/components/zh-cn/cascader)
+26. [CheckBox 复选框](https://devui.design/components/zh-cn/checkbox)
+27. [DatePicker 日期选择器](https://devui.design/components/zh-cn/datepicker)
+28. [EditableSelect 可编辑下拉框](https://devui.design/components/zh-cn/editable-select)
+29. [Form 表单](https://devui.design/components/zh-cn/form)
+30. [InputNumber 数字输入框](https://devui.design/components/zh-cn/input-number)
+31. [MultiAutoComplete 多项自动补全](https://devui.design/components/zh-cn/multi-auto-complete)
+32. [Radio 单选框](https://devui.design/components/zh-cn/radio)
+33. [Select 下拉框](https://devui.design/components/zh-cn/select)
+34. [Slider 滑动条](https://devui.design/components/zh-cn/slider)
+35. [TagsInput 标签输入](https://devui.design/components/zh-cn/tags-input)
+36. [Textarea 多行文本库](https://devui.design/components/zh-cn/textarea)
+37. [TextInput 文本框](https://devui.design/components/zh-cn/text-input)
+38. [TimePicker 时间选择器](https://devui.design/components/zh-cn/time-picker)
+39. [Toggle 开关](https://devui.design/components/zh-cn/toggle)
+40. [Transfer 穿梭框](https://devui.design/components/zh-cn/transfer)
+41. [TreeSelect 树形下拉框](https://devui.design/components/zh-cn/tree-select)
+42. [Upload 上传](https://devui.design/components/zh-cn/upload)
 
 - 数据展示
 43. [Avatar 头像](https://devui.design/components/zh-cn/avatar)
-43. [Badge 徽标](https://devui.design/components/zh-cn/badge)
-44. [Card 卡片](https://devui.design/components/zh-cn/card)
-45. [Carousel 走马灯](https://devui.design/components/zh-cn/carousel)
-46. [DataTable 表格](https://devui.design/components/zh-cn/datatable)
-47. [Gantt 甘特图](https://devui.design/components/zh-cn/gantt)
-48. [ImagePreview 图片预览](https://devui.design/components/zh-cn/ImagePreview)
-49. [Progress 进度条](https://devui.design/components/zh-cn/progress)
-50. [QuadrantDiagram 象限图](https://devui.design/components/zh-cn/quadrant-diagram)
-51. [Rate 等级评估](https://devui.design/components/zh-cn/rate)
-52. [Tags 标签](https://devui.design/components/zh-cn/tags)
-53. [TimeAxis 时间轴](https://devui.design/components/zh-cn/time-axis)
-54. [Tree 树](https://devui.design/components/zh-cn/tree)
+44. [Badge 徽标](https://devui.design/components/zh-cn/badge)
+45. [Card 卡片](https://devui.design/components/zh-cn/card)
+46. [Carousel 走马灯](https://devui.design/components/zh-cn/carousel)
+47. [DataTable 表格](https://devui.design/components/zh-cn/datatable)
+48. [Gantt 甘特图](https://devui.design/components/zh-cn/gantt)
+49. [ImagePreview 图片预览](https://devui.design/components/zh-cn/ImagePreview)
+50. [Progress 进度条](https://devui.design/components/zh-cn/progress)
+51. [QuadrantDiagram 象限图](https://devui.design/components/zh-cn/quadrant-diagram)
+52. [Rate 等级评估](https://devui.design/components/zh-cn/rate)
+53. [Tags 标签](https://devui.design/components/zh-cn/tags)
+54. [TimeAxis 时间轴](https://devui.design/components/zh-cn/time-axis)
+55. [Tree 树](https://devui.design/components/zh-cn/tree)
 
 - 布局
 56. [Layout 布局](https://devui.design/components/zh-cn/layout)
-56. [Splitter 分割器](https://devui.design/components/zh-cn/splitter)
+57. [Splitter 分割器](https://devui.design/components/zh-cn/splitter)
+
+新增组件：
+
+58. CategorySearch 分类搜索
+59. DatePickerPro 日期选择器
+60. Mention 提及
+61. NavSprite 导航精灵
