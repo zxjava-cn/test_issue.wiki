@@ -19,7 +19,7 @@ const element = <h1>Hello, { name }</h1>
 
 ## 条件渲染
 
-tsx本身也是一个条件表达式。
+jsx本身也是一个条件表达式。
 
 ### 使用 if/else
 
@@ -102,15 +102,20 @@ export default defineComponent({
       type: Function as unknown as () => ((event: MouseEvent) => void)
     }
   },
-  setup(props, ctx) { // 模板和逻辑
+  setup(props, ctx) { // 逻辑
     const { type, btnClick } = props;
 
-    return () => {
-      return <button
-        type={type}
-        onClick={btnClick}
-      >{ ctx.slots.default?.() }</button>
+    return {
+      type, btnClick
     }
+  },
+  render() { // 模板
+    const { type, btnClick } = this
+
+    return <button
+      type={type}
+      onClick={btnClick}
+    >{ this.$slots.default?.() }</button>
   }
 })
 ```
