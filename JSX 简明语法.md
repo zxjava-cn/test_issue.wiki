@@ -87,7 +87,9 @@ const element = <button style={{ width: width, fontSize: '16px' }}></button>
 - class -> className
 - tabindex -> tabIndex
 
-# 组件模板
+# 插槽
+
+如果是具名插槽，则将`default`改成具名插槽的名称，比如`myslot`，则使用`ctx.slots.myslot?.()`。
 
 button.tsx：
 
