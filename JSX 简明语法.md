@@ -69,6 +69,12 @@ const element = <a href={href}></a>
 const element = <div className={`devui-accordion-item-title ${ disabled ? 'disabled' : '' }`}></div>
 ```
 
+还可以使用数组：
+
+```
+const element = <div className={['devui-accordion-item-title', disabled && 'disabled' }`]}></div>
+```
+
 ### 样式 style
 
 ```
@@ -117,5 +123,37 @@ export default defineComponent({
       onClick={btnClick}
     >{ this.$slots.default?.() }</button>
   }
+})
+```
+
+如果只写`setup`，则插槽从`ctx`获取，并且不需要再加`$`前缀。
+
+```
+import { defineComponent } from 'vue'
+import './button.scss';
+
+type IButtonType = 'button' | 'submit' | 'reset';
+
+export default defineComponent({
+  name: 'd-button', // 组件名
+  props: { // 输入/输出
+    type: {
+      type: String as () => IButtonType,
+      default: 'button'
+    },
+    btnClick: {
+      type: Function as unknown as () => ((event: MouseEvent) => void)
+    }
+  },
+  setup(props, ctx) { // 逻辑
+    const { type, btnClick } = props;
+
+    return () => {
+      return <button
+        type={type}
+        onClick={btnClick}
+      >{ ctx.slots.default?.() }</button>
+    }
+  },
 })
 ```
