@@ -4,7 +4,7 @@
 
 如果不满足你的要求，可以遵循[tailwind(https://tailwindcss.com/docs/display)命名规范，自己按需增加。
 
-# base.scss样式使用指南
+# `base.scss`样式简明指南
 
 间距`padding`/`margin`的使用
 
