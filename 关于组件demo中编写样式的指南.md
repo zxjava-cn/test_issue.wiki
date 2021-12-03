@@ -42,6 +42,14 @@ xxl: 32px
 
 其他的间距也是一样的。
 
+如果是`left`/`right`/`top`/`bottom`，比如想设置`position: absolute; left: 20px;`，那么可以这样写：
+
+```
+<div class="absolute left-l"></div>
+```
+
+
+
 
 
 
