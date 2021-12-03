@@ -2,7 +2,7 @@
 
 如果你需要在demo的html元素中编写样式，请直接使用`packages/devui-vue/docs/.vitepress/devui-theme/styles/base.scss`文件中已经定义好的原子样式。
 
-如果不满足你的要求，可以遵循[tailwind(https://tailwindcss.com/docs/display)命名规范，自己按需增加。
+如果不满足你的要求，可以遵循[tailwind](https://tailwindcss.com/docs/display)命名规范，自己按需增加。
 
 # `base.scss`样式简明指南
 
