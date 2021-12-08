@@ -40,3 +40,48 @@ type IButtonStyle = 'common' | 'primary' | 'text' | 'text-dark' | 'danger' | 'su
 ```
 
 
+
+
+------
+
+### 英文文档
+
+
+###  API
+
+### d-button Attributes
+
+| **Attribute** | **Type**                        | **Default** | **Description** | **Jump to Demo** |
+| ------------- | ------------------------------- | ----------- | --------------- | ---------------- |
+| type          | 'button' \| 'submit' \| 'reset' | 'button'    | Optional        |                  |
+|               |                                 |             |                 |                  |
+|               |                                 |             |                 |                  |
+
+
+
+### d-button Events
+
+| **Event** | **Type**                    | **Description** | **Jump to Demo** |
+| --------- | --------------------------- | --------------- | ---------------- |
+| onClick   | (event: MouseEvent) => void | Optional        |                  |
+
+
+
+### d-button Slots
+
+| **name** | **Description**           |
+| -------- | ------------------------- |
+| --       | customize default content |
+
+### Interface  &  Types
+
+**IButtonStyle**
+
+```ts
+type IButtonStyle = 'common' | 'primary' | 'text' | 'text-dark' | 'danger' | 'success' | 'warning';
+
+```
+
+
+
+
