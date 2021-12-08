@@ -61,7 +61,7 @@ type IButtonStyle = 'common' | 'primary' | 'text' | 'text-dark' | 'danger' | 'su
 
 ### d-button Events
 
-| **Event** | **Type**                    | **Description** | **Jump to Demo** |
+| **Event Name** | **Type**                    | **Description** | **Jump to Demo** |
 | --------- | --------------------------- | --------------- | ---------------- |
 | onClick   | (event: MouseEvent) => void | Optional        |                  |
 
@@ -69,7 +69,7 @@ type IButtonStyle = 'common' | 'primary' | 'text' | 'text-dark' | 'danger' | 'su
 
 ### d-button Slots
 
-| **name** | **Description**           |
+| **Name** | **Description**           |
 | -------- | ------------------------- |
 | --       | customize default content |
 
